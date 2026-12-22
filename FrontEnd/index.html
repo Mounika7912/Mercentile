@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>
+            Mercentile
+        </title>
+    </head>
+
+    <body>
+        <header>
+            <h1>Hii!I am Mounika</h1>
+        </header>
+        <main>
+            <!--Side Bar-->
+            <aside>
+                <nav>
+                    <ul>
+                        <li> 
+                            <a href="home.html" class="active"> Home </a> 
+                        </li>
+                        <li> 
+                            <a href="transactions.html"> Transactions </a> 
+                        </li>
+                        <li> 
+                            <a href="budget.html"> Budget overview </a> 
+                        </li>
+                        <li> 
+                            <a href="saving_goals.html"> Saving Goals </a> 
+                        </li>
+                        <li> 
+                            <a href="ai_assistant.html"> AI ASSISTANT </a> 
+                        </li>
+                    </ul>
+                </nav>
+            </aside>
+            <!--Summary Cards-->
+            <section class="dashboard">
+                <section>
+                    <h1> Financial Overview </h1>
+                    <div class="summary-container">
+                        <div class="summary-card">
+                            <h3> Monthly Budget </h3>
+                            <p> amount</p>
+                        </div>
+                        <div class="summary-card">
+                            <h3> Monthly Expenses </h3>
+                            <p> amount</p>
+                        </div>
+                        <div class="summary-card">
+                            <h3> Available Balance </h3>
+                            <p> amount </p>
+                        </div>
+                        <div class="summary-card">
+                            <h3> Savings rate </h3>
+                            <p> amount</p>
+                        </div>
+                    </div>
+                </section>
+                <!--Recent empty Transactions -->
+                <section class="recent-transaction">
+                    <h2> Recent Transactions </h2>
+                    <div class="empty-state">
+                        <h3> No Transactions yet.</h3>
+                        <p> Transactions will appear when user adds them. </p>
+                    </div>
+                </section>
+                <!--Recent Transactions Table -->
+                <section>
+                    <table>
+                        <thead>
+                            <tr>
+                            <th>Transaction Type</th>
+                            <th>Date</th>
+                            <th>Amount</th>
+                            </tr>    
+                        </thead>
+                        <tbody>
+                            
+
+                        </tbody>
+                    </table>
+                </section>
+
+                <section>
+                    <h1> Budget Overview</h1>
+                    <div class="spending-container">
+                        <div class="spending-category">
+                            <div class="category-heading">
+                                <h3>Food</h3>
+                                <p>₹4,000 / ₹5,000</p>
+                                <div class="progress-bar">
+                                    <div class="food-progress progress-warning"></div>
+                                </div>
+                            </div>
+                            <p class="budget-status warning">Approaching Limit</p>
+                        </div>
+                        
+                        <div class="spending-category">
+                            <h3>Books</h3>
+                            <p>₹1500 / ₹2,000</p>
+                            <div class="progress-bar">
+                                <div class="books-progress progress-warning"></div>
+                            </div>
+                            <p class="budget-status warning">Approaching Limit</p>
+                        </div>
+                        
+                        <div class="spending-category">
+                            <h3>Stationary</h3>
+                            <p>₹500/₹1,000</p>
+                            <div class="progress-bar">
+                                <div class="stationary-progress progress-safe"></div>
+                            </div>
+                            <p class="budget-status safe">Within Budget</p>
+                        </div>
+                        
+                        <div class="spending-category">
+                            <h3>Mobile recharge</h3>
+                            <p>₹400/₹1,000</p>
+                            <div class="progress-bar">
+                                <div class="mobile-progress progress-safe"></div>
+                            </div>
+                            <p class="budget-status safe">Within Budget</p>
+                        </div>
+                        
+                        <div class="spending-category">
+                            <h3>Gifts and donation</h3>
+                            <p>₹600/₹1,000</p>
+                            <div class="progress-bar">
+                                <div class="gifts-progress progress-safe"></div>
+                            </div>  
+                            <p class="budget-status safe">Within Budget</p>
+                        </div>
+                        
+
+                    </div>
+                </section>
+                <br>
+                <h2>Overall Monthly Budget</h2>
+                <section class="budget">
+                    
+                    <div class="overall-budget">
+                        <h3>Total Budget</h3>
+                        <h4>₹15,000</h4>
+                    </div>
+                    <div class="spent">
+                        <h3>Spent</h3>
+                        <h4>₹9,000 </h4>
+                    </div>
+                    <div class="remaining">
+                        <h3>Remaining</h3>
+                        <h4>₹6,000 </h4>
+                    </div>
+                    
+                    <div class="progress-bar">
+                        <div class="budget-progress"></div>
+                    </div>
+                </section>
+            <!--Saving goals-->
+                <section>
+                    <h1>Saving Goals</h1>
+                    <h2>Overview</h2>
+                    <div class="saving-overview">
+                        
+                        <div class="saving-summary">
+                            
+                            <h3>Total Saved</h3>
+                            <p>₹31,000</p>
+                        </div>
+                        <div class="saving-summary">
+                            <h3>Total Target</h3>
+                            <p>₹95,000</p>
+                        </div>
+                        <div class="saving-summary">
+                            <h3>Active Goals</h3>
+                            <p>4</p>
+                        </div>
+                    </div>
+                    <div>
+                    <h2>Goals</h2>
+                        <div class="goal-card">
+                            <button>Add Goal</button>
+                            <h3>To Buy a Book</h3>
+                            <a href="https://amzn.in/d/04BVRo1k" class="goal-image-link">
+                            <img src="../OtherDocs/book1.jpg" alt="book" class="image"> <br>
+                            The courage to be disliked
+                                <div class="goal-overlay">
+                                    <p>Saved: ₹200</p>
+                                    <p>Remaining: ₹300</p>
+                                    <p>Completed: 40%</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div>
+                            <form class="goal-form">
+                                <label for="goal-name">Goal Name</label> 
+                                <input type="text" id="goal-name" placeholder="e.g: Buy a book">
+                                <label for="target-amount">Target Amount</label>
+                                <input type="number" id="target-amount"  placeholder="Enter you targer amount" min="1">
+                                <label for="goal-image"> Product</label>
+                                <input type="file" id="goal-image" accept="image/*">
+                                <label for="product-link"> Product Link </label>
+                                <input type="url" id="product-link" placeholder="Paste Product URL here ">
+                                <label for="desc"> Description</label>
+                                <textarea id="desc" placeholder="why?" rows=""3> </textarea>
+                                <div class="goal-form-buttons">
+                                    <button type="submit" class="create-goal-btn">Create Goal</button>
+                                    <button type="button" class="cancel-goal-btn"> Cancel</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+                <section class="ai-container">
+                    <div class="ai-header">
+                        <h1>Mercentile AI Assistant</h1>
+                        <p>Your personal financial intelligence companion.</p>
+                    </div>
+
+                    <div class="ai-chat">
+                        <div class="message-content">
+                            <h4>Mercentile AI</h4>
+                            <p>
+                                Hello! 👋 I'm your personal financial assistant.
+                                I can help you track expenses, understand your
+                                spending and manage your saving goals.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+
+                        <input
+                            type="text"
+                            placeholder="Ask me anything about your finances..."
+                            id="user-message">
+
+                        <button type="button" class="send-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                    </div>
+                    
+                </section>
+            
+
+            </section>    
+
+        </main>
+        <footer>
+             
+        </footer>
+        
+    </body>
+</html>
